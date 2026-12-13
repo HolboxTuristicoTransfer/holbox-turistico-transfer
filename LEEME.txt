@@ -1,0 +1,18 @@
+HOLBOX TURISTICO TRANSFER - SITIO ESTATICO
+
+Archivos:
+- index.html: página principal responsive.
+
+IMPORTANTE:
+Esta reconstrucción conserva el contenido, secciones, tarifas y datos de contacto que aparecen en la versión pública consultada. Las fotografías y el logotipo se cargan desde el sitio antiguo de Vercel para conservar las imágenes originales. Si el sitio antiguo deja de estar disponible, habrá que descargar y añadir esas imágenes a una carpeta local.
+
+PUBLICAR EN VERCEL DESDE GITHUB:
+1. Descomprime este ZIP en tu computadora.
+2. Abre tu repositorio GitHub: HolboxTuristicoTransfer/holbox-turistico-transfer.
+3. Pulsa Add file > Upload files (o arrastra el archivo index.html descomprimido a la página de carga).
+4. Pulsa Commit changes / Confirmar cambios.
+5. En Vercel, abre New Project e importa el repositorio holbox-turistico-transfer.
+6. Framework Preset: Other. Build Command y Output Directory pueden dejarse vacíos para este sitio estático; si solicita directorio, usa ./ .
+7. Pulsa Deploy.
+
+No se ha publicado ni conectado el dominio automáticamente. Para eso hay que completar el despliegue y después configurar Domains en Vercel.

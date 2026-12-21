@@ -10,30 +10,12 @@ export default async function handler(req, res) {
     });
   }
 
-  const token = Buffer.from(
-    `${key}:${secret}`
-  ).toString("base64");
-
-  try {
-    const respuesta = await fetch(
-      "https://api-gw.payclip.com/v1/transactions",
-      {
-        method: "GET",
-        headers: {
-          Authorization: `Basic ${token}`,
-          "Content-Type": "application/json",
-          Accept: "application/json"
-        }
-      }
-    );
-
-    return res.status(200).json({
-      conectado: respuesta.ok,
-      estado: respuesta.status
-    });
-  } catch {
-    return res.status(502).json({
-      conectado: false
-    });
-  }
+  return res.status(200).json({
+    configurado: true,
+    proveedor: "Clip",
+    entorno: "Produccion",
+    endpoint: "https://api.payclip.com/v2/checkout",
+    mensaje: "Variables disponibles. Falta validar con Clip."
+  });
 }
+       

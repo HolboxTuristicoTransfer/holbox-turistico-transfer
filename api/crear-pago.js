@@ -27,7 +27,8 @@ export default async function handler(req, res) {
         method: "GET",
         headers: {
           Authorization: `Basic ${token}`,
-          Accept: "application/json"
+    Accept: "application/json",
+"Content-Type": "application/json"
         }
       }
     );
